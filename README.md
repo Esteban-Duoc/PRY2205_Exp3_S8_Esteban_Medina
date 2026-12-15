@@ -1,8 +1,11 @@
 # PRY2205 - Experiencia 3 Semana 8 - Forma B
 
 **Asignatura:** Consulta de Bases de Datos (PRY2205)
+
 **Actividad:** Aplicando control de acceso a bases de datos
+
 **Alumno:** Esteban Medina Vásquez
+
 **Institución:** Duoc UC
 
 ## Descripción
